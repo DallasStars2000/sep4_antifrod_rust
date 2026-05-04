@@ -1,0 +1,10 @@
+FROM debian:bookworm-slim
+
+WORKDIR /app
+
+COPY target/release/antifrod .
+COPY static ./static
+
+EXPOSE 8080
+
+CMD ["./antifrod"]
